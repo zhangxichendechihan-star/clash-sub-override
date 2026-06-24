@@ -1,0 +1,14 @@
+proxies:
+  - name: 香港 01
+    type: ss
+    server: hk.example.com
+    port: 443
+    cipher: aes-128-gcm
+    password: replace-me
+  - name: 美国 01
+    type: trojan
+    server: us.example.com
+    port: 443
+    password: replace-me
+    sni: us.example.com
+
